@@ -151,7 +151,7 @@ function stage() {
       throw Error(path + ": " + error.message)
     }
   }
-  const rendered = render(index, sources, new URL(base).pathname.replace(/\/$/, ""))
+  const rendered = render(index, sources)
   for (const [target, path] of pages) {
     const file = join(content, target)
     mkdirSync(dirname(file), { recursive: true })
@@ -163,9 +163,10 @@ function stage() {
 }
 
 // Generate only public fields. Quartz also indexes frontmatter and every file in content.
-function render({ repository, artifacts, ideas = [] }, sources, prefix) {
+// Quartz adds the repository's folder to a link itself, so links start at the content root.
+function render({ repository, artifacts, ideas = [] }, sources) {
   const output = new Map()
-  const link = (title, path) => "[" + title.replaceAll("]", "\\]") + "](" + prefix + "/" +
+  const link = (title, path) => "[" + title.replaceAll("]", "\\]") + "](/" +
     path.replace(/\.md$/, "").split("/").map(segment => encodeURIComponent(segment.replaceAll(" ", "-"))).join("/") + ")"
   const terms = list => list.map(t => "- " + t.name + " · " + t.value).join("\n")
   const current = repository.usage_terms.terms
@@ -213,7 +214,7 @@ function render({ repository, artifacts, ideas = [] }, sources, prefix) {
   const list = (heading, rows) => ["## " + heading, ...rows.sort((a, b) =>
     Date.parse(b.date) - Date.parse(a.date) || a.title.toLowerCase().localeCompare(b.title.toLowerCase(), "en") ||
     a.id.localeCompare(b.id, "en")).map(r => "- " + r.line)].join("\n")
-  output.set("README.md", ["# " + team, link("Charter · Version " + charter, "CHARTER.md") +
+  output.set("README.md", ["---\ntitle: " + JSON.stringify(team) + "\n---", link("Charter · Version " + charter, "CHARTER.md") +
     " · Ratified " + repository.charter_ratified_at, terms(current), list("Claims", claims),
     list("Recorded ideas", records), link("How we publish", "POLICY.md"), link("Notes for agents", "AGENTS.md"),
     link("Exchange", "EXCHANGE.md")].join("\n\n") + "\n")
@@ -226,11 +227,14 @@ function configure() {
   const settings = parse(readFileSync(new URL("quartz.config.yaml", import.meta.url), "utf8"))
   const site = config.configuration ?? config
   site.baseUrl = process.env.PAGES_BASE_URL.replace(/^https:\/\//, "").replace(/\/$/, "")
+  site.pageTitle = JSON.parse(readFileSync("../index.json", "utf8")).repository.organization
   site.analytics = settings.analytics
   Object.assign(site.theme, settings.theme)
-  for (const name of Object.keys(settings.plugins)) {
-    const entry = Array.isArray(config.plugins) ? config.plugins.find(p => p.name === name) : config.plugins[name]
-    if (entry) entry.enabled = false
+  for (const [name, { enabled, options }] of Object.entries(settings.plugins)) {
+    const entry = config.plugins.find(p => p.source.split("/").at(-1) === name)
+    if (!entry) throw Error("Quartz no longer lists the plugin " + name)
+    entry.enabled = enabled
+    if (options) entry.options = { ...entry.options, ...options }
   }
   writeFileSync("quartz.config.yaml", stringify(config))
 }

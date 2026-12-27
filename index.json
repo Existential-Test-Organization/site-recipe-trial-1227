@@ -46,11 +46,11 @@
   "artifacts": [
     {
       "id": "claim-1",
-      "title": "Claim number 1",
+      "title": "Is a glasshouse's light enough? Soil & water",
       "state": "Settled",
       "version": 1,
       "version_path": "versions/claim-1/1.md",
-      "path": "notes/claim-1.md",
+      "path": "categories/Glass and light/Is a glasshouse's light enough? Soil & water.md",
       "versions": [
         {
           "version": 1,
@@ -64,7 +64,7 @@
       "state": "Contested",
       "version": 1,
       "version_path": "versions/claim-2/1.md",
-      "path": "notes/claim-2.md",
+      "path": "categories/Soil/Claim number 2.md",
       "versions": [
         {
           "version": 1,
@@ -78,7 +78,7 @@
       "state": "Set aside",
       "version": 1,
       "version_path": "versions/claim-3/1.md",
-      "path": "notes/claim-3.md",
+      "path": "categories/Water/Claim number 3.md",
       "versions": [
         {
           "version": 1,
@@ -92,7 +92,7 @@
       "state": "Contested",
       "version": 1,
       "version_path": "versions/claim-4/1.md",
-      "path": "notes/claim-4.md",
+      "path": "categories/Glass and light/Claim number 4.md",
       "versions": [
         {
           "version": 1,
@@ -106,7 +106,7 @@
       "state": "Settled",
       "version": 2,
       "version_path": "versions/claim-5/2.md",
-      "path": "notes/claim-5.md",
+      "path": "categories/Soil/Claim number 5.md",
       "versions": [
         {
           "version": 1,
@@ -124,7 +124,7 @@
       "state": "Contested",
       "version": 1,
       "version_path": "versions/claim-6/1.md",
-      "path": "notes/claim-6.md",
+      "path": "categories/Water/Claim number 6.md",
       "versions": [
         {
           "version": 1,

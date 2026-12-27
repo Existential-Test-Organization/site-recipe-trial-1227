@@ -9,3 +9,16 @@ plugins:
     enabled: false
   encrypted-pages:
     enabled: false
+  # Its line shows the day of the build beside the claim's own date.
+  content-meta:
+    enabled: false
+  # These load styles, scripts or players from another company's server.
+  latex:
+    enabled: false
+  obsidian-flavored-markdown:
+    enabled: true
+    options:
+      math: false
+      mermaid: false
+      enableYouTubeEmbed: false
+      enableTweetEmbed: false

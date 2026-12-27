@@ -1,5 +1,5 @@
 ---
-title: Claim number 1
+title: Is a glasshouse's light enough? Soil & water
 description: A synthetic claim about a glasshouse.
 categories:
   - Glass and light

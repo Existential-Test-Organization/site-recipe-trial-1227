@@ -8,12 +8,12 @@
         {
           "term": "crawl",
           "name": "Crawling",
-          "value": "Allowed with conditions"
+          "value": "Not allowed"
         },
         {
           "term": "conditions",
           "name": "Conditions",
-          "value": "Once daily"
+          "value": ""
         },
         {
           "term": "attribution",
@@ -83,20 +83,6 @@
         {
           "version": 1,
           "version_path": "versions/claim-3/1.md"
-        }
-      ]
-    },
-    {
-      "id": "claim-6",
-      "title": "Claim number 6",
-      "state": "Contested",
-      "version": 1,
-      "version_path": "versions/claim-6/1.md",
-      "path": "categories/Water/Claim number 6.md",
-      "versions": [
-        {
-          "version": 1,
-          "version_path": "versions/claim-6/1.md"
         }
       ]
     }

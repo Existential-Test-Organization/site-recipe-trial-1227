@@ -8,12 +8,12 @@
         {
           "term": "crawl",
           "name": "Crawling",
-          "value": "Not allowed"
+          "value": "Allowed with conditions"
         },
         {
           "term": "conditions",
           "name": "Conditions",
-          "value": ""
+          "value": "Once daily"
         },
         {
           "term": "attribution",

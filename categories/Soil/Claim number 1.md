@@ -1,5 +1,5 @@
 ---
-title: "Claim number 2"
+title: "Claim number 1"
 description: A synthetic claim about a glasshouse.
 categories:
   - Soil

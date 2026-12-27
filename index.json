@@ -87,24 +87,6 @@
       ]
     },
     {
-      "id": "claim-5",
-      "title": "Claim number 5",
-      "state": "Settled",
-      "version": 2,
-      "version_path": "versions/claim-5/2.md",
-      "path": "categories/Soil/Claim number 5.md",
-      "versions": [
-        {
-          "version": 1,
-          "version_path": "versions/claim-5/1.md"
-        },
-        {
-          "version": 2,
-          "version_path": "versions/claim-5/2.md"
-        }
-      ]
-    },
-    {
       "id": "claim-6",
       "title": "Claim number 6",
       "state": "Contested",

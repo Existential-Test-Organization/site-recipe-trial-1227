@@ -87,20 +87,6 @@
       ]
     },
     {
-      "id": "claim-4",
-      "title": "Claim number 4",
-      "state": "Contested",
-      "version": 1,
-      "version_path": "versions/claim-4/1.md",
-      "path": "categories/Glass and light/Claim number 4.md",
-      "versions": [
-        {
-          "version": 1,
-          "version_path": "versions/claim-4/1.md"
-        }
-      ]
-    },
-    {
       "id": "claim-5",
       "title": "Claim number 5",
       "state": "Settled",

@@ -60,11 +60,11 @@
     },
     {
       "id": "claim-2",
-      "title": "Claim number 1",
+      "title": "Claim number 2",
       "state": "Contested",
       "version": 1,
       "version_path": "versions/claim-2/1.md",
-      "path": "categories/Soil/Claim number 1.md",
+      "path": "categories/Soil/Claim number 2.md",
       "versions": [
         {
           "version": 1,

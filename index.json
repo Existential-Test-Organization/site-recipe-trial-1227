@@ -191,6 +191,1338 @@
           "version_path": "versions/claim-10/2.md"
         }
       ]
+    },
+    {
+      "id": "claim-11",
+      "title": "Claim number 11",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-11/1.md",
+      "path": "categories/Soil/Claim number 11.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-11/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-12",
+      "title": "Claim number 12",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-12/1.md",
+      "path": "categories/Water/Claim number 12.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-12/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-13",
+      "title": "Claim number 13",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-13/1.md",
+      "path": "categories/Glass and light/Claim number 13.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-13/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-14",
+      "title": "Claim number 14",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-14/1.md",
+      "path": "categories/Soil/Claim number 14.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-14/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-15",
+      "title": "Claim number 15",
+      "state": "Settled",
+      "version": 2,
+      "version_path": "versions/claim-15/2.md",
+      "path": "categories/Water/Claim number 15.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-15/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-15/2.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-16",
+      "title": "Claim number 16",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-16/1.md",
+      "path": "categories/Glass and light/Claim number 16.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-16/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-17",
+      "title": "Claim number 17",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-17/1.md",
+      "path": "categories/Soil/Claim number 17.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-17/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-18",
+      "title": "Claim number 18",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-18/1.md",
+      "path": "categories/Water/Claim number 18.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-18/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-19",
+      "title": "Claim number 19",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-19/1.md",
+      "path": "categories/Glass and light/Claim number 19.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-19/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-20",
+      "title": "Claim number 20",
+      "state": "Contested",
+      "version": 2,
+      "version_path": "versions/claim-20/2.md",
+      "path": "categories/Soil/Claim number 20.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-20/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-20/2.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-21",
+      "title": "Claim number 21",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-21/1.md",
+      "path": "categories/Water/Claim number 21.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-21/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-22",
+      "title": "Claim number 22",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-22/1.md",
+      "path": "categories/Glass and light/Claim number 22.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-22/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-23",
+      "title": "Claim number 23",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-23/1.md",
+      "path": "categories/Soil/Claim number 23.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-23/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-24",
+      "title": "Claim number 24",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-24/1.md",
+      "path": "categories/Water/Claim number 24.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-24/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-25",
+      "title": "Claim number 25",
+      "state": "Settled",
+      "version": 2,
+      "version_path": "versions/claim-25/2.md",
+      "path": "categories/Glass and light/Claim number 25.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-25/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-25/2.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-26",
+      "title": "Claim number 26",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-26/1.md",
+      "path": "categories/Soil/Claim number 26.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-26/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-27",
+      "title": "Claim number 27",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-27/1.md",
+      "path": "categories/Water/Claim number 27.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-27/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-28",
+      "title": "Claim number 28",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-28/1.md",
+      "path": "categories/Glass and light/Claim number 28.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-28/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-29",
+      "title": "Claim number 29",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-29/1.md",
+      "path": "categories/Soil/Claim number 29.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-29/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-30",
+      "title": "Claim number 30",
+      "state": "Contested",
+      "version": 2,
+      "version_path": "versions/claim-30/2.md",
+      "path": "categories/Water/Claim number 30.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-30/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-30/2.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-31",
+      "title": "Claim number 31",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-31/1.md",
+      "path": "categories/Glass and light/Claim number 31.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-31/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-32",
+      "title": "Claim number 32",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-32/1.md",
+      "path": "categories/Soil/Claim number 32.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-32/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-33",
+      "title": "Claim number 33",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-33/1.md",
+      "path": "categories/Water/Claim number 33.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-33/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-34",
+      "title": "Claim number 34",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-34/1.md",
+      "path": "categories/Glass and light/Claim number 34.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-34/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-35",
+      "title": "Claim number 35",
+      "state": "Settled",
+      "version": 2,
+      "version_path": "versions/claim-35/2.md",
+      "path": "categories/Soil/Claim number 35.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-35/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-35/2.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-36",
+      "title": "Claim number 36",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-36/1.md",
+      "path": "categories/Water/Claim number 36.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-36/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-37",
+      "title": "Claim number 37",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-37/1.md",
+      "path": "categories/Glass and light/Claim number 37.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-37/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-38",
+      "title": "Claim number 38",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-38/1.md",
+      "path": "categories/Soil/Claim number 38.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-38/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-39",
+      "title": "Claim number 39",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-39/1.md",
+      "path": "categories/Water/Claim number 39.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-39/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-40",
+      "title": "Claim number 40",
+      "state": "Contested",
+      "version": 2,
+      "version_path": "versions/claim-40/2.md",
+      "path": "categories/Glass and light/Claim number 40.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-40/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-40/2.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-41",
+      "title": "Claim number 41",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-41/1.md",
+      "path": "categories/Soil/Claim number 41.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-41/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-42",
+      "title": "Claim number 42",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-42/1.md",
+      "path": "categories/Water/Claim number 42.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-42/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-43",
+      "title": "Claim number 43",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-43/1.md",
+      "path": "categories/Glass and light/Claim number 43.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-43/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-44",
+      "title": "Claim number 44",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-44/1.md",
+      "path": "categories/Soil/Claim number 44.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-44/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-45",
+      "title": "Claim number 45",
+      "state": "Settled",
+      "version": 2,
+      "version_path": "versions/claim-45/2.md",
+      "path": "categories/Water/Claim number 45.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-45/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-45/2.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-46",
+      "title": "Claim number 46",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-46/1.md",
+      "path": "categories/Glass and light/Claim number 46.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-46/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-47",
+      "title": "Claim number 47",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-47/1.md",
+      "path": "categories/Soil/Claim number 47.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-47/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-48",
+      "title": "Claim number 48",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-48/1.md",
+      "path": "categories/Water/Claim number 48.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-48/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-49",
+      "title": "Claim number 49",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-49/1.md",
+      "path": "categories/Glass and light/Claim number 49.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-49/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-50",
+      "title": "Claim number 50",
+      "state": "Contested",
+      "version": 2,
+      "version_path": "versions/claim-50/2.md",
+      "path": "categories/Soil/Claim number 50.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-50/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-50/2.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-51",
+      "title": "Claim number 51",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-51/1.md",
+      "path": "categories/Water/Claim number 51.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-51/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-52",
+      "title": "Claim number 52",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-52/1.md",
+      "path": "categories/Glass and light/Claim number 52.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-52/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-53",
+      "title": "Claim number 53",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-53/1.md",
+      "path": "categories/Soil/Claim number 53.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-53/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-54",
+      "title": "Claim number 54",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-54/1.md",
+      "path": "categories/Water/Claim number 54.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-54/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-55",
+      "title": "Claim number 55",
+      "state": "Settled",
+      "version": 2,
+      "version_path": "versions/claim-55/2.md",
+      "path": "categories/Glass and light/Claim number 55.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-55/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-55/2.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-56",
+      "title": "Claim number 56",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-56/1.md",
+      "path": "categories/Soil/Claim number 56.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-56/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-57",
+      "title": "Claim number 57",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-57/1.md",
+      "path": "categories/Water/Claim number 57.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-57/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-58",
+      "title": "Claim number 58",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-58/1.md",
+      "path": "categories/Glass and light/Claim number 58.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-58/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-59",
+      "title": "Claim number 59",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-59/1.md",
+      "path": "categories/Soil/Claim number 59.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-59/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-60",
+      "title": "Claim number 60",
+      "state": "Contested",
+      "version": 2,
+      "version_path": "versions/claim-60/2.md",
+      "path": "categories/Water/Claim number 60.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-60/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-60/2.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-61",
+      "title": "Claim number 61",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-61/1.md",
+      "path": "categories/Glass and light/Claim number 61.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-61/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-62",
+      "title": "Claim number 62",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-62/1.md",
+      "path": "categories/Soil/Claim number 62.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-62/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-63",
+      "title": "Claim number 63",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-63/1.md",
+      "path": "categories/Water/Claim number 63.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-63/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-64",
+      "title": "Claim number 64",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-64/1.md",
+      "path": "categories/Glass and light/Claim number 64.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-64/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-65",
+      "title": "Claim number 65",
+      "state": "Settled",
+      "version": 2,
+      "version_path": "versions/claim-65/2.md",
+      "path": "categories/Soil/Claim number 65.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-65/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-65/2.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-66",
+      "title": "Claim number 66",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-66/1.md",
+      "path": "categories/Water/Claim number 66.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-66/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-67",
+      "title": "Claim number 67",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-67/1.md",
+      "path": "categories/Glass and light/Claim number 67.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-67/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-68",
+      "title": "Claim number 68",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-68/1.md",
+      "path": "categories/Soil/Claim number 68.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-68/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-69",
+      "title": "Claim number 69",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-69/1.md",
+      "path": "categories/Water/Claim number 69.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-69/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-70",
+      "title": "Claim number 70",
+      "state": "Contested",
+      "version": 2,
+      "version_path": "versions/claim-70/2.md",
+      "path": "categories/Glass and light/Claim number 70.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-70/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-70/2.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-71",
+      "title": "Claim number 71",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-71/1.md",
+      "path": "categories/Soil/Claim number 71.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-71/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-72",
+      "title": "Claim number 72",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-72/1.md",
+      "path": "categories/Water/Claim number 72.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-72/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-73",
+      "title": "Claim number 73",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-73/1.md",
+      "path": "categories/Glass and light/Claim number 73.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-73/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-74",
+      "title": "Claim number 74",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-74/1.md",
+      "path": "categories/Soil/Claim number 74.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-74/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-75",
+      "title": "Claim number 75",
+      "state": "Settled",
+      "version": 2,
+      "version_path": "versions/claim-75/2.md",
+      "path": "categories/Water/Claim number 75.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-75/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-75/2.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-76",
+      "title": "Claim number 76",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-76/1.md",
+      "path": "categories/Glass and light/Claim number 76.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-76/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-77",
+      "title": "Claim number 77",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-77/1.md",
+      "path": "categories/Soil/Claim number 77.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-77/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-78",
+      "title": "Claim number 78",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-78/1.md",
+      "path": "categories/Water/Claim number 78.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-78/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-79",
+      "title": "Claim number 79",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-79/1.md",
+      "path": "categories/Glass and light/Claim number 79.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-79/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-80",
+      "title": "Claim number 80",
+      "state": "Contested",
+      "version": 2,
+      "version_path": "versions/claim-80/2.md",
+      "path": "categories/Soil/Claim number 80.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-80/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-80/2.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-81",
+      "title": "Claim number 81",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-81/1.md",
+      "path": "categories/Water/Claim number 81.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-81/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-82",
+      "title": "Claim number 82",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-82/1.md",
+      "path": "categories/Glass and light/Claim number 82.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-82/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-83",
+      "title": "Claim number 83",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-83/1.md",
+      "path": "categories/Soil/Claim number 83.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-83/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-84",
+      "title": "Claim number 84",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-84/1.md",
+      "path": "categories/Water/Claim number 84.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-84/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-85",
+      "title": "Claim number 85",
+      "state": "Settled",
+      "version": 2,
+      "version_path": "versions/claim-85/2.md",
+      "path": "categories/Glass and light/Claim number 85.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-85/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-85/2.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-86",
+      "title": "Claim number 86",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-86/1.md",
+      "path": "categories/Soil/Claim number 86.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-86/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-87",
+      "title": "Claim number 87",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-87/1.md",
+      "path": "categories/Water/Claim number 87.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-87/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-88",
+      "title": "Claim number 88",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-88/1.md",
+      "path": "categories/Glass and light/Claim number 88.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-88/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-89",
+      "title": "Claim number 89",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-89/1.md",
+      "path": "categories/Soil/Claim number 89.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-89/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-90",
+      "title": "Claim number 90",
+      "state": "Contested",
+      "version": 2,
+      "version_path": "versions/claim-90/2.md",
+      "path": "categories/Water/Claim number 90.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-90/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-90/2.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-91",
+      "title": "Claim number 91",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-91/1.md",
+      "path": "categories/Glass and light/Claim number 91.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-91/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-92",
+      "title": "Claim number 92",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-92/1.md",
+      "path": "categories/Soil/Claim number 92.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-92/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-93",
+      "title": "Claim number 93",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-93/1.md",
+      "path": "categories/Water/Claim number 93.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-93/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-94",
+      "title": "Claim number 94",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-94/1.md",
+      "path": "categories/Glass and light/Claim number 94.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-94/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-95",
+      "title": "Claim number 95",
+      "state": "Settled",
+      "version": 2,
+      "version_path": "versions/claim-95/2.md",
+      "path": "categories/Soil/Claim number 95.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-95/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-95/2.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-96",
+      "title": "Claim number 96",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-96/1.md",
+      "path": "categories/Water/Claim number 96.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-96/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-97",
+      "title": "Claim number 97",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-97/1.md",
+      "path": "categories/Glass and light/Claim number 97.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-97/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-98",
+      "title": "Claim number 98",
+      "state": "Contested",
+      "version": 1,
+      "version_path": "versions/claim-98/1.md",
+      "path": "categories/Soil/Claim number 98.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-98/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-99",
+      "title": "Claim number 99",
+      "state": "Settled",
+      "version": 1,
+      "version_path": "versions/claim-99/1.md",
+      "path": "categories/Water/Claim number 99.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-99/1.md"
+        }
+      ]
+    },
+    {
+      "id": "claim-100",
+      "title": "Claim number 100",
+      "state": "Contested",
+      "version": 2,
+      "version_path": "versions/claim-100/2.md",
+      "path": "categories/Glass and light/Claim number 100.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-100/1.md"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-100/2.md"
+        }
+      ]
     }
   ],
   "ideas": [

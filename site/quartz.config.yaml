@@ -7,8 +7,6 @@ plugins:
     enabled: false
   comments:
     enabled: false
-  encrypted-pages:
-    enabled: false
   # Its line shows the day of the build beside the claim's own date.
   content-meta:
     enabled: false

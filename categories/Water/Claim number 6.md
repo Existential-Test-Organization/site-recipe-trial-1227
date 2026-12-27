@@ -1,5 +1,5 @@
 ---
-title: Claim number 6
+title: "Claim number 6"
 description: A synthetic claim about a glasshouse.
 categories:
   - Water

@@ -167,7 +167,8 @@ function stage() {
 function render({ repository, artifacts, ideas = [] }, sources) {
   const output = new Map()
   const link = (title, path) => "[" + title.replaceAll("]", "\\]") + "](/" +
-    path.replace(/\.md$/, "").split("/").map(segment => encodeURIComponent(segment.replaceAll(" ", "-"))).join("/") + ")"
+    // Quartz decodes the rest and turns it into the page's address by its own rule, which drops ? and #.
+    encodeURI(path.replace(/[?#]/g, "")).replaceAll("(", "%28").replaceAll(")", "%29") + ")"
   const terms = list => list.map(t => "- " + t.name + " · " + t.value).join("\n")
   const current = repository.usage_terms.terms
   const charter = current.find(t => t.term === "version").value

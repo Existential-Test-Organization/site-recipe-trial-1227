@@ -1,5 +1,5 @@
 ---
-title: Claim number 4
+title: "Claim number 4"
 description: A synthetic claim about a glasshouse.
 categories:
   - Glass and light

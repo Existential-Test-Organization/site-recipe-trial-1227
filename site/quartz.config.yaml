@@ -1,0 +1,11 @@
+analytics: null
+theme:
+  fontOrigin: local
+  cdnCaching: false
+plugins:
+  og-image:
+    enabled: false
+  comments:
+    enabled: false
+  encrypted-pages:
+    enabled: false

@@ -1,0 +1,72 @@
+name: Public site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      content: ${{ steps.stage.outputs.content }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - id: pin
+        run: cat site/quartz.pin >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: ${{ steps.pin.outputs.node }}
+      - id: pages
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
+        with:
+          enablement: false
+      - name: Install the writer's YAML reader
+        run: |
+          archive=$(npm pack yaml@2.9.0 --ignore-scripts --silent)
+          test "$(openssl dgst -sha512 -binary "$archive" | openssl base64 -A)" = "2AvhNX3mb8zd6Zy7INTtSpl1F15HW6Wnqj0srWlkKLcpYl/gMIMJiyuGq2KeI2YFxUPjdlB+3Lc10seMLtL4cA=="
+          mkdir -p node_modules/yaml
+          tar -xzf "$archive" -C node_modules/yaml --strip-components=1
+      - id: stage
+        env:
+          PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: node site/stage.mjs
+      - if: steps.stage.outputs.content
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: jackyzha0/quartz
+          ref: ${{ steps.pin.outputs.commit }}
+          path: quartz
+          persist-credentials: false
+      - if: steps.stage.outputs.content
+        working-directory: quartz
+        env:
+          CONTENT: ${{ steps.stage.outputs.content }}
+          PAGES_BASE_URL: ${{ steps.stage.outputs.base_url }}
+          NOINDEX: ${{ steps.stage.outputs.noindex }}
+        run: |
+          npm ci
+          node ../site/stage.mjs configure
+          npx --no-install quartz plugin install
+          npx --no-install quartz build -d "$CONTENT"
+          node ../site/stage.mjs finish
+      - if: steps.stage.outputs.content
+        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+        with:
+          path: quartz/public
+  deploy:
+    needs: build
+    if: needs.build.outputs.content
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - name: Check the default branch again
+        run: test "$(git ls-remote --exit-code "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" HEAD | cut -f1)" = "$GITHUB_SHA"
+      - uses: actions/deploy-pages@d6db90192e79393cec6bae910ca2223697f9e6b4

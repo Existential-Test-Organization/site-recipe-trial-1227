@@ -69,4 +69,4 @@ jobs:
     steps:
       - name: Check the default branch again
         run: test "$(git ls-remote --exit-code "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" HEAD | cut -f1)" = "$GITHUB_SHA"
-      - uses: actions/deploy-pages@d6db90192e79393cec6bae910ca2223697f9e6b4
+      - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
